@@ -185,7 +185,7 @@ export default function LandingPage() {
         {
           id: "2",
           title: "Je li klima uključena?",
-          content: "Klima se u pojedinim apartmanima nadoplaćuje prema dogovoru.",
+          content: "Klima se uključuje u cijenu.",
         },
         {
           id: "3",
