@@ -111,7 +111,7 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             faqs={[
-              { id: "1", title: "Gdje se nalazi Villa Juric?", content: "Nalazimo se u mirnijem dijelu Crikvenice." },
+              { id: "1", title: "Gdje se nalazi Villa Juric?", content: "Nalazimo se u mirnijem dijelu Crikvenice.  Adresa: Ul. Drage Gervaisa 13" },
               { id: "2", title: "Je li klima uključena?", content: "Klima se uključuje u cijenu." },
               { id: "3", title: "Koliko je daleko plaža?", content: "Ugodna šetnja nizbrdo do mora traje oko 10-15 minuta." },
               { id: "4", title: "Primaju li se kućni ljubimci?", content: "Molimo kontaktirajte nas unaprijed ako želite dovest ljubimca" },
