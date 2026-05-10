@@ -11,14 +11,14 @@ import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarS
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
-import { Home, Globe } from "lucide-react";
+import { Home } from "lucide-react";
 
 export default function LandingPage() {
   const toggleLanguage = () => {
     const currentLang = document.documentElement.lang;
     const newLang = currentLang === "en" ? "hr" : "en";
     document.documentElement.lang = newLang;
-    alert("Language switched to " + newLang.toUpperCase() + ". (Implementation would typically hook into i18n context)");
+    alert("Language switched to " + newLang.toUpperCase() + ".");
   };
 
   return (
@@ -45,7 +45,7 @@ export default function LandingPage() {
         { name: "EN/HR", id: "#" }
       ]}
       brandName="Villa Juric"
-      onNavClick={(id) => {
+      onNavClick={(id: string) => {
         if (id === "#") toggleLanguage();
         else document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
       }}
@@ -65,7 +65,6 @@ export default function LandingPage() {
 
   <div id="about" data-section="about">
       <TestimonialAboutCard
-      useInvertedBackground={true}
       tag="Naša priča"
       title="Dobrodošli u Villa Juric"
       description="Smještena u mirnom dijelu Crikvenice, Villa Juric nudi savršen spoj privatnosti i gostoljubivosti. Naš cilj je pružiti vam nezaboravan odmor uz personalizirani pristup."
@@ -73,6 +72,7 @@ export default function LandingPage() {
       icon={Home}
       imageSrc="http://img.b2bpic.net/free-photo/bouquet-presents-bed_23-2147742138.jpg"
       mediaAnimation="blur-reveal"
+      useInvertedBackground={true}
     />
   </div>
 
