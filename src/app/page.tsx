@@ -195,7 +195,7 @@ export default function LandingPage() {
         {
           id: "4",
           title: "Primaju li se kućni ljubimci?",
-          content: "Molimo kontaktirajte nas unaprijed za provjeru dostupnosti ljubimaca.",
+          content: "Molimo kontaktirajte nas unaprijed ako želite dovest ljubimca",
         },
         {
           id: "5",
