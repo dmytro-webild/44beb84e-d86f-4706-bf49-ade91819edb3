@@ -52,7 +52,7 @@ export default function LandingPage() {
           <HeroLogoBillboard
             background={{ variant: "plain" }}
             logoText="Villa Juric Crikvenica"
-            description="Vaša oaza mira s pogledom na more. Uživajte u udobnosti naših apartmana uz ljubaznu obiteljsku atmosferu. Kontakt: 0913021997 Email: crikvenicaapartment@gmail.com"
+            description="Vaša oaza mira s pogledom na more. Uživajte u udobnosti naših apartmana uz ljubaznu obiteljsku atmosferu. "
             buttons={[{ text: "Rezervirajte smještaj", href: "#contact" }]}
             imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif"
             mediaAnimation="slide-up"
