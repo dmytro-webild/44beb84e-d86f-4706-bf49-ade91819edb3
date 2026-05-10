@@ -115,7 +115,7 @@ export default function LandingPage() {
               { id: "2", title: "Je li klima uključena?", content: "Klima se uključuje u cijenu." },
               { id: "3", title: "Koliko je daleko plaža?", content: "Ugodna šetnja nizbrdo do mora traje oko 5-10  minuta." },
               { id: "4", title: "Primaju li se kućni ljubimci?", content: "Molimo kontaktirajte nas unaprijed ako želite dovest ljubimca" },
-              { id: "5", title: "Kako rezervirati smještaj?", content: "Rezervaciju možete izvršiti putem telefona ili e-maila." }
+              { id: "5", title: "Kako rezervirati smještaj?", content: "Rezervaciju možete izvršiti putem stranice traum-ferienwohnungen.de." }
             ]}
             title="Česta pitanja"
             description="Sve što vas zanima o boravku kod nas."
