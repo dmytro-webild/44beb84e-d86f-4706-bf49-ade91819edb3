@@ -11,7 +11,7 @@ import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarS
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
-import { Home, Languages } from "lucide-react";
+import { Home } from "lucide-react";
 
 export default function LandingPage() {
   const toggleLanguage = () => {
@@ -42,18 +42,10 @@ export default function LandingPage() {
               { name: "About", id: "about" },
               { name: "Features", id: "features" },
               { name: "Contact", id: "contact" },
-              { name: "EN", id: "#" }
+              { name: "EN/HR", id: "#" }
             ]}
             brandName="Villa Juric"
           />
-          <button 
-            onClick={toggleLanguage}
-            className="fixed top-4 right-4 z-50 p-2 bg-white/10 backdrop-blur-sm rounded-full flex items-center gap-2 text-sm font-semibold hover:bg-white/20 transition-all"
-            aria-label="Toggle Language"
-          >
-            <Languages className="w-4 h-4" />
-            EN/HR
-          </button>
         </div>
 
         <div id="hero" data-section="hero">
@@ -106,7 +98,7 @@ export default function LandingPage() {
               { id: "1", title: "Divan odmor", quote: "Odličan pogled i ljubazni domaćini!", name: "Ana", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-standing-kitchen_107420-12358.jpg" },
               { id: "2", title: "Uredno i čisto", quote: "Apartman je bio besprijekorno čist.", name: "Marko", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/man-with-headphones-relaxing-outdoors_23-2148739306.jpg" },
               { id: "3", title: "Mirna lokacija", quote: "Savršeno za odmor od gradske vreve.", name: "Ivana", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/cheerful-woman-straw-hat-having-fun-stretches-hands-camera_273443-595.jpg" },
-              { id: "4", title: "Preporuka", quote: "Vratit ćemo se sigurno!", name: "Petar", role: "Gost", imageSrc: "http://img.b2bpic.net/travel-concept-close-up-portrait-young-beautiful-attractive-girl-wtih-trendy-hat-smiling-white-b_1258-110449.jpg" },
+              { id: "4", title: "Preporuka", quote: "Vratit ćemo se sigurno!", name: "Petar", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/travel-concept-close-up-portrait-young-beautiful-attractive-girl-wtih-trendy-hat-smiling-white-b_1258-110449.jpg" },
               { id: "5", title: "Odlično iskustvo", quote: "Sve pohvale za gostoprimstvo.", name: "Sara", role: "Gost", imageSrc: "http://img.b2bpic.net/restful-carefree-teenage-boy-with-trendy-mustache-beard-lies-green-lawn-near-his-skateboard_273609-8761.jpg" }
             ]}
             title="Što kažu naši gosti"
