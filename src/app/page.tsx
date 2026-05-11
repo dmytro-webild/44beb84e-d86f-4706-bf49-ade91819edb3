@@ -140,7 +140,7 @@ export default function LandingPage() {
             background={{ variant: "plain" }}
             tag="Kontaktirajte nas"
             title="Rezervirajte svoj termin"
-            description="Kontaktirajte nas izravno za najbolje cijene i dostupnost vašeg termina: 0913021997 | crikvenicaapartment@gmail.com"
+            description="Kontaktirajte nas izravno za najbolje cijene i dostupnost vašeg termina:traum-ferienwohnungen.de | crikvenicaapartment@gmail.com"
             buttons={[{ text: "Pošaljite upit", href: "mailto:crikvenicaapartment@gmail.com" }]}
           />
         </div>
