@@ -95,7 +95,9 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={true}
             testimonials={[
-              { id: "1", title: "Divan odmor", quote: "Odličan pogled i ljubazni domaćini!", name: "Ana", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-standing-kitchen_107420-12358.jpg" },
+              { id: "1", title: '"Mega Aussicht
+Es ist genau wie auf den Bildern. Mega Aussicht! Fernglas ist Pflicht (Delfine beobachten). Von Strand nach oben laufen ist etwas anstrengend aber es lohnt sich. Wir kommen wieder"
+Nevjerojatan pogled! Točno je kao na slikama. Nevjerojatan pogled! Dalekozor je obavezan (za promatranje dupina). Šetnja od plaže prema gore je malo naporna, ali vrijedi. Vratit ćemo se!', quote: "Odličan pogled i ljubazni domaćini!", name: "Alexander Reinke, Lage Germany", role: "Gost", imageSrc: "https://storage.googleapis.com/webild/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785436175082-6kx2ovi2.avif" },
               { id: "2", title: "Uredno i čisto", quote: "Apartman je bio besprijekorno čist.", name: "Marko", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/man-with-headphones-relaxing-outdoors_23-2148739306.jpg" },
               { id: "3", title: "Mirna lokacija", quote: "Savršeno za odmor od gradske vreve.", name: "Ivana", role: "Gost", imageSrc: "http://img.b2bpic.net/free-photo/cheerful-woman-straw-hat-having-fun-stretches-hands-camera_273443-595.jpg" },
               { id: "4", title: "Preporuka", quote: "Vratit ćemo se sigurno!", name: "Petar", role: "Gost", imageSrc: "http://img.b2bpic.net/travel-concept-close-up-portrait-young-beautiful-attractive-girl-wtih-trendy-hat-smiling-white-b_1258-110449.jpg" },
