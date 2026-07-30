@@ -38,12 +38,12 @@ export default function ProductsPage() {
             title="Naša ponuda smještaja"
             description="Istražite naše prostrane i udobne apartmane idealne za vaš odmor."
             items={[
-              { title: "Apartman 1", tags: "4 osobe, pogled more", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 2 }, { icon: Waves, label: "Pogled", value: "More" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif" },
+              { title: "Apartman 1", tags: "4 osobe, pogled more", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 2 }, { icon: Waves, label: "Pogled", value: "More" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif?_wi=1" },
               { title: "Apartman 2", tags: "2 osobe, terasa", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 1 }, { icon: Star, label: "Kategorija", value: "4*" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427446727-hkczx8of.avif" },
               { title: "Apartman 3", tags: "3 osobe, balkon", badge: "Zauzeto", details: [{ icon: Wifi, label: "Wi-Fi", value: "Brzi" }, { icon: Car, label: "Parking", value: "Da" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427504311-zyaxrjuq.avif" },
               { title: "Apartman 4", tags: "2 osobe, mirno", badge: "Dostupno", details: [{ icon: Waves, label: "Pogled", value: "Vrt" }, { icon: Wifi, label: "Wi-Fi", value: "Da" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427560333-r34oolx1.avif" },
               { title: "Apartman 5", tags: "4 osobe, komfor", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 2 }, { icon: Car, label: "Parking", value: "Da" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778503172169-9vs3k1kb.jpg" },
-              { title: "Apartman 6", tags: "5 osoba, prostrano", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 3 }, { icon: Waves, label: "Pogled", value: "More" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif" }
+              { title: "Apartman 6", tags: "5 osoba, prostrano", badge: "Dostupno", details: [{ icon: BedDouble, label: "Kreveti", value: 3 }, { icon: Waves, label: "Pogled", value: "More" }], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif?_wi=2" }
             ]}
             textAnimation="fade-blur"
           />
