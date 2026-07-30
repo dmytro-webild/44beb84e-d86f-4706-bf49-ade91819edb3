@@ -66,7 +66,7 @@ export default function LandingPage() {
             description="Smještena u mirnom dijelu Crikvenice, Villa Juric nudi savršen spoj privatnosti i gostoljubivosti. Naš cilj je pružiti vam nezaboravan odmor uz personalizirani pristup."
             subdescription="S velikih balkona pruža se predivan pogled na more, a naši apartmani su dizajnirani da se osjećate kao kod kuće."
             icon={Home}
-            imageSrc="http://img.b2bpic.net/free-photo/bouquet-presents-bed_23-2147742138.jpg"
+            imageSrc="https://storage.googleapis.com/webild/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427423780-arogryko.avif"
             mediaAnimation="blur-reveal"
             useInvertedBackground={true}
           />
@@ -80,9 +80,9 @@ export default function LandingPage() {
             useInvertedBackground={false}
             features={[
               { title: "Pogled na more", description: "Veliki balkoni s očaravajućim pogledom na Kvarner.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778414609045-ece64xm9.avif" },
-              { title: "Gostoljubivi domaćini", description: "Tu smo za vas u svakom trenutku tijekom vašeg boravka.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778502061325-yhibqrhg.avif" },
-              { title: "Urednost i komfor", description: "Dobro opremljeni apartmani za bezbrižan odmor.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778503136522-dm1uvwc5.jpg" },
-              { title: "Besplatan Wi-Fi", description: "Brzi internet dostupan u cijelom objektu.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778502584343-bbjh0lv3.webp" },
+              { title: "Gostoljubivi domaćini", description: "Tu smo za vas u svakom trenutku tijekom vašeg boravka.", imageSrc: "https://storage.googleapis.com/webild/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427446727-hkczx8of.avif" },
+              { title: "Urednost i komfor", description: "Dobro opremljeni apartmani za bezbrižan odmor.", imageSrc: "https://storage.googleapis.com/webild/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427504311-zyaxrjuq.avif" },
+              { title: "Besplatan Wi-Fi", description: "Brzi internet dostupan u cijelom objektu.", imageSrc: "https://storage.googleapis.com/webild/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1785427560333-r34oolx1.avif" },
               { title: "Privatni parking", description: "Osiguran parking prostor za sve naše goste.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D8m7fbPJLZ4gl0tzPm4TbM9ONO/uploaded-1778503172169-9vs3k1kb.jpg" }
             ]}
             title="Što nudimo?"
